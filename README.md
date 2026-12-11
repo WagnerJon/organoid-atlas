@@ -1,6 +1,6 @@
 # Organoid Atlas - Interactive visualization and exploratory analysis of 3D cell morphology
 
-[![DOI](https://zenodo.org/badge/1382329799.svg)](https://zenodo.org/badge/latestdoi/1382329799)
+[![DOI](https://zenodo.org/badge/1382329799.svg)](https://doi.org/10.5281/zenodo.23570819)
 
 Native macOS visualization and exploratory analysis of smaller 3D organoid and cell datasets, with linked microscopy, shape comparisons and scientific rendering workflows. Supporting experiments compare segmentation, classical morphometry and learned representations. **108 stacks · 1,088 segmented cells** from [Mouse-Organoid-Cells-CBG](https://github.com/juglab/EmbedSeg/releases/tag/v0.1.0).
 
